@@ -1,0 +1,4 @@
+pandas
+pyPDF2
+docx2txt
+openpyxl
